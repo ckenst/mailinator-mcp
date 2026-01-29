@@ -1,0 +1,6 @@
+{
+  "apiToken": "your_mailinator_api_token_here",
+  "baseUrl": "https://api.mailinator.com/v2",
+  "serverName": "mailinator-mcp",
+  "serverVersion": "1.0.0"
+}

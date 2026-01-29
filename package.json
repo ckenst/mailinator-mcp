@@ -1,0 +1,23 @@
+{
+  "name": "mailinator-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Mailinator API integration",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test-connection.js"
+  },
+  "keywords": [
+    "mcp",
+    "mailinator",
+    "email",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5"
+  }
+}
